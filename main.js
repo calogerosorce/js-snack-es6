@@ -135,7 +135,10 @@ for (let i = 0; i < squadre.length; i++) {
 
 const squadreName = []
 for (let i = 0; i < squadre.length; i++) {
-    squadreName.push(squadre[i].name)
-    squadreName.push(squadre[i].falli_subiti)
+    const squadra = {
+        name: squadre[i].name,
+        falli_subiti: squadre[i].falli_subiti
+    }
+    squadreName.push(squadra)
 }
 console.log(squadreName);
