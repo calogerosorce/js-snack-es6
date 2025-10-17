@@ -77,7 +77,7 @@ for (let i = 0; i < bici.length; i++) {
 }
 console.log(biciPesoMinore);
 const colEl = document.getElementById('col')
-colEl.innerHTML = `QUESTA BICI ${biciPesoMinore.name} PESA ${biciPesoMinore.peso} KG`
+colEl.innerHTML = `QUESTA BICI ${biciPesoMinore.name} PESA ${biciPesoMinore.peso} KG ED E' LA PIU' LEGGERA`
 
 
 //Snack number 2
