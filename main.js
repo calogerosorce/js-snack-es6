@@ -67,15 +67,75 @@ const bici = [
     }
 ];
 
-let biciPesoMinore = bici[0]
+let biciPesoMinore = bici[1]
 
 for (let i = 0; i < bici.length; i++) {
     if (bici[i].peso < biciPesoMinore.peso) {
         biciPesoMinore = bici[i]
-        //biciPesoMinore.push(element)
     }
 
 }
 console.log(biciPesoMinore);
+const colEl = document.getElementById('col')
+colEl.innerHTML = `QUESTA BICI ${biciPesoMinore.name} PESA ${biciPesoMinore.peso} KG`
 
 
+//Snack number 2
+
+
+function getRandom(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+
+
+let squadre = [{
+    name: 'Juventus',
+    punti_fatti: 0,
+    falli_subiti: 0
+},
+{
+    name: 'Milan',
+    punti_fatti: 0,
+    falli_subiti: 0
+},
+{
+    name: 'Inter',
+    punti_fatti: 0,
+    falli_subiti: 0
+},
+{
+    name: 'Lazio',
+    punti_fatti: 0,
+    falli_subiti: 0
+},
+{
+    name: 'Roma',
+    punti_fatti: 0,
+    falli_subiti: 0
+},
+{
+    name: 'Napoli',
+    punti_fatti: 0,
+    falli_subiti: 0
+}
+]
+
+
+
+for (let i = 0; i < squadre.length; i++) {
+    if (squadre[i].punti_fatti === 0 && squadre[i].falli_subiti === 0) {
+        squadre[i].punti_fatti = getRandom(1, 20)
+        squadre[i].falli_subiti = getRandom(1, 20)
+    }
+    console.log(squadre[i]);
+
+}
+
+
+const squadreName = []
+for (let i = 0; i < squadre.length; i++) {
+    squadreName.push(squadre[i].name)
+    squadreName.push(squadre[i].falli_subiti)
+}
+console.log(squadreName);
