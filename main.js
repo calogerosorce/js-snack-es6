@@ -22,3 +22,47 @@ Tools 2:
 -Array Name and Falli subiti
 -Log
 */
+
+//Array di oggetti che descrivono il nome e il peso della bici
+const bici = [
+    {
+        name: 'BMX',
+        peso: 6
+    },
+    {
+        name: 'Specialized',
+        peso: 7.5
+    },
+    {
+        name: 'Trek',
+        peso: 8.2
+    },
+    {
+        name: 'Cannondale',
+        peso: 7.8
+    },
+    {
+        name: 'Bianchi',
+        peso: 6.9
+    },
+    {
+        name: 'Pinarello',
+        peso: 7.1
+    },
+    {
+        name: 'Scott',
+        peso: 8.5
+    },
+    {
+        name: 'Giant',
+        peso: 7.9
+    },
+    {
+        name: 'Cervélo',
+        peso: 6.8
+    },
+    {
+        name: 'Colnago',
+        peso: 7.3
+    }
+];
