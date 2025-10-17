@@ -27,7 +27,7 @@ Tools 2:
 const bici = [
     {
         name: 'BMX',
-        peso: 6
+        peso: 7
     },
     {
         name: 'Specialized',
@@ -43,7 +43,7 @@ const bici = [
     },
     {
         name: 'Bianchi',
-        peso: 6.9
+        peso: 6
     },
     {
         name: 'Pinarello',
@@ -59,10 +59,23 @@ const bici = [
     },
     {
         name: 'Cervélo',
-        peso: 6.8
+        peso: 10
     },
     {
         name: 'Colnago',
         peso: 7.3
     }
 ];
+
+let biciPesoMinore = bici[0]
+
+for (let i = 0; i < bici.length; i++) {
+    if (bici[i].peso < biciPesoMinore.peso) {
+        biciPesoMinore = bici[i]
+        //biciPesoMinore.push(element)
+    }
+
+}
+console.log(biciPesoMinore);
+
+
